@@ -1,0 +1,6 @@
+{
+  "name": "ConferencePilot AI",
+  "description": "Autonomous corporate event intelligence and multi-agent conference scheduling platform with deterministic conflict resolution.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
